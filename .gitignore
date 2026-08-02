@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Database credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Raw and processed datasets
+data/raw/*.csv
+data/processed/*.csv
