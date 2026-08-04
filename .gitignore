@@ -1,16 +1,29 @@
 # Virtual environment
 .venv/
+venv/
 
-# Database credentials
+# Environment variables and passwords
 .env
+.streamlit/secrets.toml
 
-# Python cache
+# Python cache files
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Jupyter temporary files
+.ipynb_checkpoints/
 
 # macOS files
 .DS_Store
 
-# Raw and processed datasets
-data/raw/*.csv
-data/processed/*.csv
+# VS Code settings
+.vscode/
+
+# Raw datasets
+data/raw1/
+data/raw2/
+
+# Temporary files
+*.log
