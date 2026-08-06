@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 import streamlit as st
+from auth import require_login, logout_button
 
 
 # ==========================================================
@@ -38,13 +39,14 @@ st.set_page_config(
     page_icon="👥",
     layout="wide"
 )
-
+require_login()
+logout_button()
 
 # ==========================================================
 # Page Header
 # ==========================================================
 
-st.title("👥 Customer Analysis")
+st.title("Customer Analysis")
 
 st.markdown(
     """
@@ -118,7 +120,7 @@ if not customer_kpi_df.empty:
     # Customer and Marketplace KPI Cards
     # ======================================================
 
-    st.subheader("📌 Customer and Marketplace KPIs")
+    st.subheader("Customer and Marketplace KPIs")
 
     row1_col1, row1_col2, row1_col3 = st.columns(3)
 
@@ -170,9 +172,9 @@ if not customer_kpi_df.empty:
     # Connection Confirmation
     # ======================================================
 
-    st.success(
-        "Customer KPI data was loaded successfully from MySQL."
-    )
+    #st.success(
+   #     "Customer KPI data was loaded successfully from MySQL."
+    #)
 
 
     # ======================================================
@@ -181,7 +183,7 @@ if not customer_kpi_df.empty:
 
     st.divider()
 
-    st.subheader("💡 Initial Customer Insight")
+    st.subheader(" Initial Customer Insight")
 
     st.info(
         f"""

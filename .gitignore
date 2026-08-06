@@ -27,3 +27,10 @@ data/raw2/
 
 # Temporary files
 *.log
+
+# Environment and secret files
+.env
+.streamlit/secrets.toml
+
+
+
